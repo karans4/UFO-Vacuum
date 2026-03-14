@@ -1,0 +1,4 @@
+interface:
+  display_name: "PICO WebSpatial"
+  short_description: "PICO OS 6 spatial web hackathon builder"
+  default_prompt: "Use $pico-webspatial-hackathon to assess, scope, and build a PICO OS 6 WebSpatial demo."

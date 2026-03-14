@@ -1,0 +1,4 @@
+interface:
+  display_name: "World Labs API"
+  short_description: "Generate and inspect World Labs worlds"
+  default_prompt: "Use $world-labs-api to integrate World Labs generation, polling, and asset retrieval into this project."
